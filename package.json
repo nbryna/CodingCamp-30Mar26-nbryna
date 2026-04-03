@@ -1,0 +1,9 @@
+{
+  "name": "expense-budget-visualizer",
+  "version": "1.0.0",
+  "description": "Browser-only Expense & Budget Visualizer",
+  "scripts": {
+    "test": "\"C:\\Program Files\\Adobe\\Adobe Photoshop 2025\\node.exe\" --test tests/unit.test.js tests/property.test.js"
+  },
+  "private": true
+}
